@@ -2,6 +2,12 @@
 
 Reproduce the numerical analyses for revision 2 from six frozen GEO datasets. The study compares independent colonic and endometrial cohorts. The external cohorts test expression associations, not classifier performance. The uterine-fluid comparison is ART versus fertile controls, not a RIF case–control study.
 
+## License and citation
+
+Original software author: **Peter Artimovič**. The project scripts are licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). Keep the original author attribution when redistributing the code, including modified versions. Mark your changes and their dates. See [NOTICE](NOTICE) for the attribution term and [THIRD_PARTY.md](THIRD_PARTY.md) for exclusions.
+
+Please cite the software using [CITATION.cff](CITATION.cff). The associated manuscript is listed separately with its four authors. Academic citation is requested, not a condition of running the software or publishing results.
+
 ## Run
 
 Clone the repository with Git. No submission ZIP files, Git LFS or credentials are required. The first run downloads public GEO files and pinned xCell resources. See [sources and terms](THIRD_PARTY.md) before use. Use 64-bit Python 3.12 (tested with 3.12.14) and R 4.4.2 with Bioconductor 3.20. Run the following in the checkout root. Activate the virtual environment before installing Python packages.

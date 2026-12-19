@@ -1,3 +1,7 @@
+# IBD-associated transcription and endometrial receptivity
+# Original author: Peter Artimovič
+# SPDX-License-Identifier: GPL-3.0-only
+
 from pathlib import Path
 import numpy as np,pandas as pd
 O=Path('out');V=Path('Revision_2026-11-15')

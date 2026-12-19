@@ -1,3 +1,7 @@
+# IBD-associated transcription and endometrial receptivity
+# Original author: Peter Artimovič
+# SPDX-License-Identifier: GPL-3.0-only
+
 from bench import *
 from scipy.stats import fisher_exact
 from scipy.stats.contingency import odds_ratio

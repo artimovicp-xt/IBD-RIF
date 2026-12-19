@@ -1,3 +1,7 @@
+# IBD-associated transcription and endometrial receptivity
+# Original author: Peter Artimovič
+# SPDX-License-Identifier: GPL-3.0-only
+
 suppressPackageStartupMessages(library(DESeq2))
 root <- normalizePath('.',winslash='/'); rev <- file.path(root,'Revision_2026-11-15')
 out <- file.path(root,'out'); dir.create(file.path(out,'DE'),recursive=TRUE,showWarnings=FALSE)

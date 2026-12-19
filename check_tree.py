@@ -1,3 +1,7 @@
+# IBD-associated transcription and endometrial receptivity
+# Original author: Peter Artimovič
+# SPDX-License-Identifier: GPL-3.0-only
+
 """Dependency-free checkout test. This does not substitute for run.py."""
 import csv
 import hashlib

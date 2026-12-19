@@ -1,6 +1,6 @@
 # Sources, attribution and reuse
 
-This repository separates the study authors' analysis from upstream resources. It is not a blanket grant of rights to any data, assay or software. No general reuse licence for the authors' original work has been granted in this checkout. Contact the authors for permissions beyond applicable law and platform terms. The applicable terms for independently installed software remain those of its distributors.
+The [GPL-3.0-only licence](LICENSE) and [author attribution](NOTICE) cover the original project scripts marked with that SPDX identifier. They do not relicense third-party software, downloaded resources, data tables, manuscript materials or scientific results. No rights to an assay are granted. Independently installed software remains subject to its own terms.
 
 ## Gene Expression Omnibus
 

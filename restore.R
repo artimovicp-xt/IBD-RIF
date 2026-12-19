@@ -1,3 +1,7 @@
+# IBD-associated transcription and endometrial receptivity
+# Original author: Peter Artimovič
+# SPDX-License-Identifier: GPL-3.0-only
+
 # Run from the checkout root. Install renv only in this project.
 stopifnot(getRversion() == "4.4.2", file.exists("renv.lock"))
 dir.create(".r-lib", showWarnings = FALSE)

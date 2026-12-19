@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software when using the analysis workflow. If you discuss
+  the study findings, please also cite the associated manuscript listed below.
+type: software
+title: "IBD-associated transcription and endometrial receptivity: analysis workflow"
+authors:
+  - family-names: "Artimovič"
+    given-names: "Peter"
+license: GPL-3.0-only
+abstract: >-
+  R and Python workflow for comparing colonic inflammatory bowel disease
+  signatures with endometrial receptivity genes in recurrent implantation
+  failure, with complementary uterine-fluid extracellular-vesicle analyses.
+keywords:
+  - transcriptomics
+  - inflammatory bowel disease
+  - endometrial receptivity
+  - recurrent implantation failure
+references:
+  - type: unpublished
+    title: "Cross-tissue convergence of inflammatory bowel disease signatures and endometrial receptivity genes in recurrent implantation failure"
+    authors:
+      - family-names: "Artimovič"
+        given-names: "Peter"
+      - family-names: "Dražil"
+        given-names: "Dávid"
+      - family-names: "Komárová"
+        given-names: "Slavomíra"
+      - family-names: "Rabajdová"
+        given-names: "Miroslava"
