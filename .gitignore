@@ -1,0 +1,17 @@
+data/out/
+data/GSE106602_SpainRIF_rawcounts.csv
+data/**/*.gz
+data/**/xCell.R
+data/**/xCell.data.rda
+*.rds
+*.tar
+*.zip
+.env*
+__pycache__/
+.venv/
+.r-lib/
+.Rhistory
+.RData
+.Rproj.user/
+*.log
+~$*

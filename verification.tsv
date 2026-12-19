@@ -1,0 +1,47 @@
+component	verdict	rows	statistics	max_abs_difference_or_note	reference
+CD_vs_Control_adjusted.tsv	Exactly reproduced	36275	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\CD_vs_Control_adjusted.tsv
+CD_vs_Control_unadjusted.tsv	Exactly reproduced	36275	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\CD_vs_Control_unadjusted.tsv
+CD_vs_UC_adjusted.tsv	Exactly reproduced	33305	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\CD_vs_UC_adjusted.tsv
+CD_vs_UC_unadjusted.tsv	Exactly reproduced	33305	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\CD_vs_UC_unadjusted.tsv
+RIF_vs_fertile_adjusted.tsv	Exactly reproduced	31148	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\RIF_vs_fertile_adjusted.tsv
+RIF_vs_fertile_unadjusted.tsv	Exactly reproduced	31148	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\RIF_vs_fertile_unadjusted.tsv
+UC_vs_Control_adjusted.tsv	Exactly reproduced	36162	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\UC_vs_Control_adjusted.tsv
+UC_vs_Control_unadjusted.tsv	Exactly reproduced	36162	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\DE\UC_vs_Control_unadjusted.tsv
+GSE111974.tsv	Exactly reproduced	32080	logFC adj.P.Val	[0.0, 0.0]	Revision_2026-11-15\external\GSE111974\limma_RIF_vs_fertile_all.tsv
+GSE103465.tsv	Exactly reproduced	19043	logFC adj.P.Val	[0.0, 0.0]	Revision_2026-11-15\external\GSE103465\limma_RIF_vs_fertile_all.tsv
+P5.tsv	Exactly reproduced	22192	log2FoldChange padj	[0.0, 0.0]	Revision_2026-11-15\external\GSE305811\DESeq2_RIF_vs_control_P5_all.tsv
+Fertile_LH7_vs_Fertile_LH2.tsv	Exactly reproduced	30634	log2FoldChange padj	[0.0, 0.0]	Analysis\results\GSE158958_IBERA\DESeq2_Fertile_LH7_vs_Fertile_LH2_all.tsv
+ART_LH7_vs_Fertile_LH7.tsv	Exactly reproduced	34027	log2FoldChange padj	[0.0, 0.0]	Analysis\results\GSE158958_IBERA\DESeq2_ART_LH7_vs_Fertile_LH7_all.tsv
+ART_LH7_vs_Fertile_LH2.tsv	Exactly reproduced	36204	log2FoldChange padj	[0.0, 0.0]	Analysis\results\GSE158958_IBERA\DESeq2_ART_LH7_vs_Fertile_LH2_all.tsv
+colon_covariates.tsv	Exactly reproduced	108	PC1 PC2	[0.0, 0.0]	Revision_2026-11-15\xCell_TPM\colon_covariates.tsv
+endometrium_covariates.tsv	Exactly reproduced	35	PC1 PC2	[0.0, 0.0]	Revision_2026-11-15\xCell_TPM\endometrium_covariates.tsv
+all_ORA_results.tsv	Exactly reproduced	103919	pvalue p.adjust	[0.0, 0.0]	Revision_2026-11-15\pathway_xCell\all_ORA_results.tsv
+Logistic regression	Reproduced within documented numerical tolerance	35	OOF probability	2.220446049250313e-16	repeated_oof_predictions.tsv
+Random forest	Reproduced within documented numerical tolerance	35	OOF probability	0.0	repeated_oof_predictions.tsv
+SVM (RBF)	Reproduced within documented numerical tolerance	35	OOF probability	0.0	repeated_oof_predictions.tsv
+UC vs Control log2FC	Exactly reproduced	3320	R1 numerical bridge	0.0	R1_bridge.tsv
+UC vs Control FDR	Exactly reproduced	3320	R1 numerical bridge	0.0	R1_bridge.tsv
+CD vs Control log2FC	Exactly reproduced	3320	R1 numerical bridge	0.0	R1_bridge.tsv
+CD vs Control FDR	Exactly reproduced	3320	R1 numerical bridge	0.0	R1_bridge.tsv
+CD vs UC log2FC	Exactly reproduced	3320	R1 numerical bridge	0.0	R1_bridge.tsv
+CD vs UC FDR	Exactly reproduced	3320	R1 numerical bridge	0.0	R1_bridge.tsv
+RIF_vs_fertile	Reproduced within documented numerical tolerance	21	R1 numerical bridge	1.021405182655144e-14	R1_bridge.tsv
+RIF_vs_fertile BH	Reproduced within documented numerical tolerance	21	R1 numerical bridge	1.2989609388114332e-14	R1_bridge.tsv
+Fertile_LH7_vs_Fertile_LH2	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+Fertile_LH7_vs_Fertile_LH2 BH	Reproduced within documented numerical tolerance	21	R1 numerical bridge	3.2311742677852644e-27	R1_bridge.tsv
+ART_LH7_vs_Fertile_LH7	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+ART_LH7_vs_Fertile_LH7 BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+CD_vs_Control adjusted	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+CD_vs_Control adjusted BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+CD_vs_UC adjusted	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+CD_vs_UC adjusted BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+RIF_vs_fertile adjusted	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+RIF_vs_fertile adjusted BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+UC_vs_Control adjusted	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+UC_vs_Control adjusted BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+GSE103465	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+GSE103465 BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+GSE111974	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+GSE111974 BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+GSE305811	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv
+GSE305811 BH	Exactly reproduced	21	R1 numerical bridge	0.0	R1_bridge.tsv

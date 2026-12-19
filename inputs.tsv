@@ -1,0 +1,115 @@
+role	path	bytes	SHA256	series	series_locator	original_download
+core	ERA_genepanel.csv	1690	2f2aa23deb04760882c19bf393a0b810a2fc7effac70d06960c25384cd250bac		local	unknown
+core	IBD_intersect_ERA_panel.tsv	3601	21e0ee1d6e7d882839029657b221e0c396f8392d5777b90730f1530c96a252d1		local	unknown
+core	metadata_LH7.csv	543	4837969d5bdbc8ace5f03048e0c45d655bca5fa59478e47a5784b59ba3c9cd6d	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown
+external	GSE106602_SpainRIF_rawcounts.csv	4645626	28dc413e1faf688bf35ef6a519ca37453c0d8a0f0de1a0e84f332322864be86b	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown
+core	Analysis/results/repeated_oof_predictions.tsv	2691	a4d6e29aba5c0243ddf6d49df09da04248dd320d891224e7a25c9cfcacf89602	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown
+core	Analysis/results/GSE158958_IBERA/selected_samples.tsv	5280	1d89ada8f0c81f68cec853bb28dc469dfef0993302989a9ed759b2d2ee78775b	GSE158958	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S1.xlsx	298781	d137ccda8913dafb15992b8f2fb14297b2d125b742b8e6db0e0b0fec3e617fa9		local	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S10.xlsx	5089	70e18a7cfedc242591d2b9b018e12934b8c95a3e91b483f6e2ee96ef9b9cb76c		local	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S2.xlsx	10269	1da869c7aeff7485a51c95f2831b5c305de1fb66295e05396794b19fffe53548		local	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S3.xlsx	5741	9fd72f148e554bf3a263aa3a89cc6cc9baeae61c31601dfd49c3956efd24fcf9		local	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S4.xlsx	5864	c2621e6e130d967caf2e59600143a0df22e32dfa4b9a05cac15f3ca72cf6b7c1		local	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S7.xlsx	17358	f43c2774acf174826eb548086cb4babb6caff4835549bd8a13d5582d6593ea7d		local	unknown
+core	Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S8.xlsx	14489	595d335b45c76761f1f9b175ced24d625b331786bd170b5e2a534c7356274258		local	unknown
+core	Revision_2026-11-15/audit/GSE106602_sample_selection.tsv	5135	968c2968bc853cc93732b67e95a1646d53b933ce371e6d3d7f63e4db46c81c16	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown
+core	Revision_2026-11-15/audit/GSE165512_sample_selection.tsv	11289	ce3918ada3b5840bc70fe61dbb990b729f8fe212dfa38a93b7e443f19c8945f6	GSE165512	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165512	unknown
+core	Revision_2026-11-15/summary/GSE158958_sample_selection.tsv	8460	f68ddfa1688ab8fbab5e05d162a2623a9e86b7321468d07eb92fdf95abfc9aff	GSE158958	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958	unknown
+core	Revision_2026-11-15/external/GSE103465/metadata_1.tsv	391	402ad11cd80949383a94ec6846405ce522145f64cd1e23763f18d39230a4fa80	GSE103465	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103465	unknown
+core	Revision_2026-11-15/external/GSE111974/metadata_1.tsv	3433	b2d0a4354970b7789d1d1a48fb856e976db39f192895581d5dbed22aefda678f	GSE111974	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111974	unknown
+core	Revision_2026-11-15/external/GSE305811/metadata_1.tsv	7150	c2489bd4fb1e84d6608a91c8c0b2fdea758b56d6d5a12c9bf424ae6db6be0220	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+core	Revision_2026-11-15/external/GSE103465/included_samples.tsv	238	445e4f1a2bd93049ed9fd4b35feceafc7aece3198e0d5dad213bfcdd40bf905e	GSE103465	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103465	unknown
+core	Revision_2026-11-15/external/GSE111974/included_samples.tsv	2356	5843d7fa9aca5322dcbab190d4c9a27c675029e7ef841d4abc8018ce60c63c40	GSE111974	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111974	unknown
+core	Revision_2026-11-15/external/GSE305811/sample_selection.tsv	10368	f865b7305a8555e575b0088790cbbcc83cefbd918d04ae9e83c445c31419d3c6	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Analysis/results/GSE158958_IBERA/GSE158958_counts_exp2.txt.gz	2860856	5f722a1bb7389653911a5c5a8967f78b2218465d5b26e2a850f3889e695ec4f9	GSE158958	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958	unknown
+R	Analysis/results/GSE158958_IBERA/DESeq2_ART_LH7_vs_Fertile_LH2_all.tsv	4197882	e86201f64608808b7c7298a8a5ecfa714c3e3905f0f3627dd5db839e2bbbe36a	GSE158958	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958	unknown
+R	Analysis/results/GSE158958_IBERA/DESeq2_ART_LH7_vs_Fertile_LH7_all.tsv	3924891	412290da3dd13ed536819bfd7785550cc3f438077d87047d349ae02e2f0c5627	GSE158958	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958	unknown
+R	Analysis/results/GSE158958_IBERA/DESeq2_Fertile_LH7_vs_Fertile_LH2_all.tsv	3551969	9f6fd24cba85b4c77af835f5c02381e7e560d47e0fe93c10002c51ad91e8b1ac	GSE158958	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958	unknown
+R	Analysis/results/GSE165512_heatmap/GSE165512_metadata.tsv	8234	a7123b7da0d8080902bd3aea53873d0700f0100e214ac4d1face111544181ab2	GSE165512	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165512	unknown
+R	Analysis/results/GSE165512_heatmap/GSE165512_target5_metadata.tsv	1198	6b31cc10307d62a54cdbd253e9058012153ca051c6dc720251c52e788bbc8bad	GSE165512	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165512	unknown
+external	Analysis/results/GSE165512_heatmap/GSE165512_raw_counts_GRCh38.p13_NCBI.tsv.gz	6074452	6e10066469b502b8f862a32c1764d1b9d9527ec80656d5db4d5da59046ed9aa0	GSE165512	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165512	unknown
+R	results/enrichment/tables/common_IBD_GO_BP_full.tsv	56538	37968fcb3132c4ef7494fb9f60273fb17b083ad53b17ad87b2939e3946f91fe2		local	unknown
+R	results/enrichment/tables/common_IBD_GO_BP_simplified.tsv	34247	8be55d78fc5c542cc29abd72f75756fad60a6e8fbc354958e88f9de363eed583		local	unknown
+R	results/enrichment/tables/common_IBD_Reactome.tsv	17650	84fb8350cc85b44c9184d236543e65b9f7cebfeb00314e4e9453145827fa9fb3		local	unknown
+R	results/enrichment/tables/RIF_strict_DE_GO_BP_full.tsv	183445	f37e5ae605ac642184ef10f0dc8bf2bd485529a2979f8b7afef2f6320ede7f44		local	unknown
+R	results/enrichment/tables/RIF_strict_DE_GO_BP_simplified.tsv	71853	29442178d988c41d56516a1d53c76c5aea1eab52bd3cf21d0bfc43beeadc9302		local	unknown
+R	results/enrichment/tables/RIF_strict_DE_Reactome.tsv	16439	162992feec40042ac46f296f2d8eeaab1d76abc958ea4fe9a1b0cdfc1025d4d5		local	unknown
+external	Revision_2026-11-15/external/GSE103465/GSE103465_series_matrix.txt.gz	1832327	a8e4df926019c0946076f6cc178243bc9be4195429a9aab4ecda093bbfbf470b	GSE103465	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103465	unknown
+external	Revision_2026-11-15/external/GSE111974/GSE111974_series_matrix.txt.gz	8500307	07855aa25691658a5a8564b4338b0564786ea00cf0134ba2df03735906974b8a	GSE111974	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111974	unknown
+R	Revision_2026-11-15/external/GSE103465/GPL16043_annotation.tsv	1017976	daf8fa261e3a1647fe459af7822e8884c530a63cb6adc8bf010f2a4fa0b0c0ed	GSE103465	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103465	unknown
+R	Revision_2026-11-15/external/GSE111974/GPL17077_annotation.tsv	1092570	b715b3780ce4599c684c97a7cfa947dbe4f27ab29539aaa6d0f0b9ad6f508e73	GSE111974	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111974	unknown
+R	Revision_2026-11-15/external/GSE103465/limma_RIF_vs_fertile_all.tsv	2139137	8edb1998455873a6d50ce868c217dc6df5060fcb6d5cecff08be545500733038	GSE103465	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103465	unknown
+R	Revision_2026-11-15/external/GSE111974/limma_RIF_vs_fertile_all.tsv	3694278	3de3bd7ab9d7e342bd73157adeb4eeb18dce19c538a51cd408428490e3ac5653	GSE111974	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111974	unknown
+R	Revision_2026-11-15/external/GSE305811/DESeq2_RIF_vs_control_P5_all.tsv	2717045	4cb87d4a5f41d8a90f0e356638f46242c7be8999012e4f5d74fe8c32adbf545b	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185363_Project_YKSZ_ERT_220719_01X_001_1004_htseq_count_gene_level_expression_matrix.tsv.gz	187109	5e8fdd132bb04aa588087f5b246ddd25ce352d1c1f110e737b887c055dfcaea8	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185364_Project_YKSZ_ERT_221212_01X_01_0065_htseq_count_gene_level_expression_matrix.tsv.gz	195237	6a7cbc4d709a7a734c27611eb00720d0f745bf69eaaaa96f461ed1bdd7832a42	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185365_Project_YKSZ_ERT_230706_01X_01_0328_htseq_count_gene_level_expression_matrix.tsv.gz	190022	f7cb8e07227f2415c130cbb7a4cd7f778308704d29eb17feb5e46ac4d9b2abec	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185366_Project_YKSZ_ERT_240812_01X_0001_0585_htseq_count_gene_level_expression_matrix.tsv.gz	192579	b6b02d668d40acbfd1659397193587db8951ce5081915865f17c8fc264ff42ee	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185367_Project_YKSZ_ERTRD2000_220430_01X_01_0936_htseq_count_gene_level_expression_matrix.tsv.gz	191719	bcf67fd768710811982b4ecb1291adf805748df6f0123b13bd019c06a938fc14	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185368_Project_YKSZ_ERT_240412_01X_0001_2646_htseq_count_gene_level_expression_matrix.tsv.gz	192083	2610cf2ff9e0fd3f66936728ea575c126a1f36ea8125615694d06930a293411e	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185369_Project_YKSZ_ERT_240130_01X_0001_0207_htseq_count_gene_level_expression_matrix.tsv.gz	191904	b61a1fd23f5b1e47f0ab613fc58031b996b4012926981307e711cfa07a24e572	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185370_Project_YKSZ_ERT_240502_01X_0002_0540_htseq_count_gene_level_expression_matrix.tsv.gz	191023	ffa878ed59a8a2da7bbf1b05a57723a3fb1d03022871d8c3591e8dca4d3593a5	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185371_Project_YKSZ_ERT_240425_01X_0001_0272_htseq_count_gene_level_expression_matrix.tsv.gz	192155	d856887fbaef57cd8dfceb117c88d9b992696dcb245095f490431ea40e383abe	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185372_Project_YKSZ_ERT_240820_01X_0001_0592_htseq_count_gene_level_expression_matrix.tsv.gz	192670	cc32869d7d7cd839c27cd25de71ca7f59592a36bc12ac9dc38617199d3e6f4d3	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185373_Project_YKSZ_ERT_240309_01X_0001_0521_htseq_count_gene_level_expression_matrix.tsv.gz	194660	316872d5755ebe1d2e5ac7b6dc321dd47c40b46b9b04558765efb4e985ed1e54	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185374_Project_YKSZ_ERT_231202_01X_01_0465_htseq_count_gene_level_expression_matrix.tsv.gz	194034	4a99d79dace2c8f66cc1ca8035645a1b297239cc0f4410d7d4f6d4c23104ec13	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185375_Project_YKSZ_ERT_230402_01X_02_0181_htseq_count_gene_level_expression_matrix.tsv.gz	193272	ffe374b8c1ab24e8497c85e9d70f39d2651be8d4c697e1f021853c3597903f79	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185376_Project_YKSZ_ERT_230402_01X_01_0181_htseq_count_gene_level_expression_matrix.tsv.gz	193735	fc3b6f55139584950d3ee30418837cf36024cc942d19934b700ba7d847aa15e0	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185377_Project_YKSZ_ERT_240522_01X_0001_0301_htseq_count_gene_level_expression_matrix.tsv.gz	191864	d2e0b2f9833dd324436847423ce2ee59c02d276d5dbbdc99c6c72d7587b18b57	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185378_Project_YKSZ_ERT_221129_01X_02_0051_htseq_count_gene_level_expression_matrix.tsv.gz	195159	c385eeb66f989aac15cdf1a9da211c9c3c2ebc1e54dffec243218a5be685bb5b	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185379_Project_YKSZ_ERT_240719_01X_0001_0365_htseq_count_gene_level_expression_matrix.tsv.gz	194116	fd4ef43874f0467f18f2de5a9e7de1e9a428d196fb8239343ecae97307cdbf59	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185380_Project_YKSZ_ERT_240320_01X_0001_0253_htseq_count_gene_level_expression_matrix.tsv.gz	190095	338a8aa203a215ede2857895ed6da3a3b3229e53b8601df4f4fdb59d7a4b4f6d	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185381_Project_YKSZ_ERT_220527_01X_01_0960_htseq_count_gene_level_expression_matrix.tsv.gz	186334	da5c8366e3b70b343f17acc08431e169af4e99b137d1cc4866ee80f94d854301	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185382_Project_YKSZ_ERT_240522_01X_0002_0301_htseq_count_gene_level_expression_matrix.tsv.gz	192332	50d6d14952c2e6bd0998b7437afad35fddc55145390dc7dcaf3e28b0fe5a2538	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185383_Project_YKSZ_ERT_240419_01X_0001_0531_htseq_count_gene_level_expression_matrix.tsv.gz	191262	d62b10d95ceeaec02fdd14a0cf45c5a32c320a4a41d9e3cc8e25d65b36a59b15	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185384_Project_YKSZ_ERT_230424_01X_01_0214_htseq_count_gene_level_expression_matrix.tsv.gz	192854	f264d9f2cfed7554bcfedb00fc3c2549d425bb148a92db7749ee530cc030b048	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185385_Project_YKSZ_ERT_240413_01X_0003_2646_htseq_count_gene_level_expression_matrix.tsv.gz	192197	1f5fdecdd19a77968c3be56f1fadadd43675412d15148150e2264b40afd8f855	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185386_Project_YKSZ_ERT_240502_01X_0003_0540_htseq_count_gene_level_expression_matrix.tsv.gz	190770	8e64767442dc82288f0ba61e5ebda6de851a001a8422c6911a9b93ce6134bfc4	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185387_Project_YKSZ_ERT_240104_01X_0001_0167_htseq_count_gene_level_expression_matrix.tsv.gz	193039	7bde4499ceee8b65afa63d8a866cdbda35d391dcef55fb4cee852bda82cc6b84	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185388_Project_YKSZ_ERT_230511_01X_02_0237_htseq_count_gene_level_expression_matrix.tsv.gz	192602	bd300286a3a025ebe2ab86cd7a121af339ceddc74b48fa616eea3c6fad9d7949	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185389_Project_YKSZ_ERT_240820_01X_0004_0592_htseq_count_gene_level_expression_matrix.tsv.gz	191915	8ab4e392367088b6e82c8ae6dfda517d0dee9018a4518d1107a46febfb7ea18c	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+external	Revision_2026-11-15/external/GSE305811/raw/GSM9185390_Project_YKSZ_ERT_230911_01X_01_0393_htseq_count_gene_level_expression_matrix.tsv.gz	193291	8fbe5abeb37a3670de46498bfd27922a40708453653c50c008b8f57e723c6c6f	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/CD_vs_Control_adjusted.tsv	4131464	06c7f4672859865b72e4567f14bfbcca28116966e67e53149b5b28634d4bd97b		local	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/CD_vs_Control_unadjusted.tsv	4115658	f19f75d9f1a465b2da39ec5a56a021049cb10143f59a35cc3a34e57177709d6c		local	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/CD_vs_UC_adjusted.tsv	3749801	3e06c8fbedc4170e83d4d979036cf802014ef0ae559f5d4044d0ca6ae9c36c77		local	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/CD_vs_UC_unadjusted.tsv	3763782	55b0fcddadc0f9680646fefc3acffd37be287b6911d56c66df3505d9aaeff152		local	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/RIF_vs_fertile_adjusted.tsv	3620416	d9239f20e752e25057a279f9b19cd4ac80b9e6b403867a2d006054f1280f3c7d		local	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/RIF_vs_fertile_unadjusted.tsv	3647139	f3f5c94518d0749c062ae1fd69775e9db1600a3ec2822036d2233c1d3d9ca05a	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/UC_vs_Control_adjusted.tsv	4126878	4d14cbd1e002a2c07bb31475c4c39507fdd26faefb41c1dcdaac00c7636697b0		local	unknown
+R	Revision_2026-11-15/pathway_xCell/DE/UC_vs_Control_unadjusted.tsv	4131785	d6d7358285ba41d391c641f5b5536e392a7d5a46faf6fa15c153dfd38a0887bc		local	unknown
+R	Revision_2026-11-15/pathway_xCell/all_ORA_results.tsv	28609896	8a8e062691e45e306d652a4b27f2dd2a79ebbbc225da34867e92c0b950b71ded		local	unknown
+R	Revision_2026-11-15/summary/frozen_colon_annotation.tsv	597287	a455ba8950149da72b632581dfb78e120b36ba2a8123c4adf9386472a7b2c1e0		local	unknown
+external	Revision_2026-11-15/references/xCell.data.rda	137867	71711ae117af1b544ecaac34da1e3da5b67d72b88bc5f38394e3480ee3f89150		local	unknown
+external	Revision_2026-11-15/references/xCell.R	13126	51623263f81ced65416622d9044fb2d6966d60e1f6a23c5b9e218aeb8fd542c8		local	unknown
+external	Revision_2026-11-15/references/GSE106602_norm_counts_TPM_GRCh38.p13_NCBI.tsv.gz	5474387	28b801a8400d5cfd2af9a15bfa117f5a62d529010582e8cbbe66bb3dd844a3a9	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown
+external	Revision_2026-11-15/references/GSE165512_norm_counts_TPM_GRCh38.p13_NCBI.tsv.gz	10827252	a65c205d34d2749a9eccb496b99e769254846012bab0f53de29afd4d20cab0ef	GSE165512	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165512	unknown
+R	Revision_2026-11-15/xCell_TPM/colon_covariates.tsv	12495	0a0126c7174a32857013c5b7dbdc98525ed3c8513953ca2c645971bcde8302e1		local	unknown
+R	Revision_2026-11-15/xCell_TPM/endometrium_covariates.tsv	4394	e377a75a4d2ccc934850cb8b55e8ac833ff2efbcc264c60a416a1a23f3f56ff8		local	unknown
+R	Revision_2026-11-15/external/GSE305811/fixed21_replication_P5.tsv	3723	3dfa79856ba395d580f57042b5ffdb7577d2f2c40ef6ed90c931578ad5c344ac	GSE305811	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811	unknown
+author	ERA_genepanel_DiazGimeno2011_Table1.csv	1450	32aaee8dd811e8492f826b105dc377070679158724a1006cc5aa85c9aabc37ff		author / local	unknown
+author	ERA_Table1_symbol_crosswalk.tsv	3783	38a1945d88ff469e221b8a0ae22cd7f8d78d740d3c8febc896c16f2f2aa2c5db		author / local	unknown
+checkpoint	reference/balance.tsv	478	1597ff247f7a5b8bec749bbd4b793e6b5567785fa19213988594cc7aac6f7f18		author / local	unknown
+checkpoint	reference/benchmark.tsv	1123	f697cb7410b80755832a9d449756377f382173d48d535a5986b47859ddce624b		author / local	unknown
+checkpoint	reference/folds.tsv	58655	1b32da14e04920c7dcf36e91e623a79edd2d73044553a12cb64e32810fd2ea04		author / local	unknown
+checkpoint	reference/full_matched.tsv	711669	9de58ab43940559ce4205daa92a118ba06568a2b7d6cd3f81f841708d2b172d5		author / local	unknown
+checkpoint	reference/full_size.tsv	698186	c6ab22a87f433be563e800b92f7170953a8fb26d293921147b03ca3ada788a85		author / local	unknown
+checkpoint	reference/ml.tsv	187391	678bab14ccfd0a40ae9514d6e614da48f4581aa82b533d59f54d1bd97c16ca9b		author / local	unknown
+checkpoint	reference/ml_summary.tsv	525	597c52662fcca806ab20ba0c1056ac6c55e18a2ee5b8555c06602e06011ad55f		author / local	unknown
+checkpoint	reference/oof.tsv	1176	291a6aba88d0cc9dafcd4b5786bf3a693243d8fb6332b0c8f669a3ec620f2ea7		author / local	unknown
+checkpoint	reference/prior_sensitivity/balance.tsv	476	f7cbbb5084d9adec7008f3803f36fc4a2634274de6fc032720f98610393e36d0		author / local	unknown
+checkpoint	reference/prior_sensitivity/benchmark.tsv	1115	436458635d7e6ac48d5bfa4e95b291da9a0918eb73e852361267e24bfeb24a54		author / local	unknown
+checkpoint	reference/prior_sensitivity/folds.tsv	58655	1b32da14e04920c7dcf36e91e623a79edd2d73044553a12cb64e32810fd2ea04		author / local	unknown
+checkpoint	reference/prior_sensitivity/full_matched.tsv	710829	a7c0fe5f884e0f700b66f0ee758b6118147e42ba3e3490d0e42a23bb9b93f466		author / local	unknown
+checkpoint	reference/prior_sensitivity/full_size.tsv	697848	33154b7c9cbbb4edc9c3252d76e466b1006a8c890f32715051e9c2497e505171		author / local	unknown
+checkpoint	reference/prior_sensitivity/ml.tsv	186981	40cf4a1ff97db6eb49ed100f16a093083a72b20ddac3644943a03c72a46cc356		author / local	unknown
+checkpoint	reference/prior_sensitivity/ml_summary.tsv	537	1d7d46772bcf12f6dc99c687fa49479aff0dc28f10ec1cc22c4824ac6173d739		author / local	unknown
+checkpoint	reference/prior_sensitivity/oof.tsv	1176	291a6aba88d0cc9dafcd4b5786bf3a693243d8fb6332b0c8f669a3ec620f2ea7		author / local	unknown
+expected	expected/benchmark.tsv	1115	436458635d7e6ac48d5bfa4e95b291da9a0918eb73e852361267e24bfeb24a54			
+expected	expected/candidate_ORA.tsv	266	1c622335570b600123e9556f78c71530a22217d6be1fe1d33b99c790e8adad27			
+expected	expected/ml_summary.tsv	537	1d7d46772bcf12f6dc99c687fa49479aff0dc28f10ec1cc22c4824ac6173d739			
+expected	expected/model_QC.tsv	784	8345af2fd8dc70e29cd9c6d81fcba6d5e825e4759a01b70c7d8150e41ec8c260			
+expected	expected/R2_size21.tsv	1102	f643c7bee9bf5ccbf408173188e667f0d07a6675420304f38a86d1615c188bff			
+expected	expected/R2_size23.tsv	251	26e2cf70302af652c71fa104112c6dffcdd3c61b9b58d78f65aed87e0c01d84e			
+expected	expected/retention.tsv	541	fd10e064ecb7bbfe62b7b4c1d8be39bdb59a8b732ace22ab5038ab3d08a9e63f			
+expected	expected/subtype.tsv	562	012ed7b50c3ee2f2dc56431504428a80e45d5ec412503d2af287602e3241fbb7			
+mapping	LH7_symbols.tsv	650091	eeb614ae22aa14bea3e8f9b0c0352f133817e2f4094dade35654f254065626b2	GSE106602	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602	unknown

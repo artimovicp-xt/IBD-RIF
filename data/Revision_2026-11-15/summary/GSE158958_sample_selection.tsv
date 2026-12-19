@@ -1,0 +1,94 @@
+title	geo_accession	platform_id	tissue:ch1	retained	exclusion_reason
+T22	GSM4816442	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T25	GSM4816443	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T26	GSM4816444	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T27	GSM4816445	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T30	GSM4816446	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T31	GSM4816447	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T32	GSM4816448	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T33	GSM4816449	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T34	GSM4816450	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+T35	GSM4816451	GPL18573	Endometrial tissue	False	non-target endometrial tissue
+UF22	GSM4816452	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF25	GSM4816453	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF26	GSM4816454	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF27	GSM4816455	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF30	GSM4816456	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF31	GSM4816457	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF32	GSM4816458	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF33	GSM4816459	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF34	GSM4816460	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+UF35	GSM4816461	GPL18573	Uterine fluid derived Extracellular Vesicles	False	non-target control population
+EUF1	GSM4816479	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF10	GSM4816480	GPL18573	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+EUF11	GSM4816481	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF12	GSM4816482	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF15	GSM4816485	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF16	GSM4816486	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF17	GSM4816487	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF2	GSM4816488	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF4	GSM4816498	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF5	GSM4816509	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF7	GSM4816513	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF9	GSM4816515	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+F1LHplus2	GSM4816523	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+F1LHplus7	GSM4816524	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+F2LHplus2	GSM4816525	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+F2LHplus7	GSM4816526	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+F3LHplus2	GSM4816527	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+F3LHplus7	GSM4816528	GPL18573	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF19	GSM4816462	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+EUF20	GSM4816463	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF21	GSM4816464	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+EUF22	GSM4816465	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF23	GSM4816466	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+EUF24	GSM4816467	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF25	GSM4816468	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+EUF26	GSM4816469	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF27	GSM4816470	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF28	GSM4816471	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF29	GSM4816472	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+EUF30	GSM4816473	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study low coverage/quality
+F4LHplus2	GSM4816474	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F5LHplus2	GSM4816475	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F4LHplus7	GSM4816476	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F5LHplus7	GSM4816477	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F6LHplus7	GSM4816478	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study incomplete fertile pair
+EUF13	GSM4816483	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF14	GSM4816484	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF31	GSM4816489	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF32	GSM4816490	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF33	GSM4816491	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF34	GSM4816492	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF35	GSM4816493	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF36	GSM4816494	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF37	GSM4816495	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF38	GSM4816496	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF39	GSM4816497	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF40	GSM4816499	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF41	GSM4816500	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF42	GSM4816501	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF43	GSM4816502	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF44	GSM4816503	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF45	GSM4816504	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF46	GSM4816505	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF47	GSM4816506	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF48	GSM4816507	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF49	GSM4816508	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF50	GSM4816510	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF51	GSM4816511	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF52	GSM4816512	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+EUF8	GSM4816514	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F12LHplus2	GSM4816516	GPL24676	Uterine fluid derived Extracellular Vesicles	False	source-study incomplete fertile pair
+F14LHplus2	GSM4816517	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F14LHplus7	GSM4816518	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F15LHplus2	GSM4816519	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F15LHplus7	GSM4816520	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F16LHplus2	GSM4816521	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F16LHplus7	GSM4816522	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F7LHplus2	GSM4816529	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F7LHplus7	GSM4816530	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F8LHplus2	GSM4816531	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F8LHplus7	GSM4816532	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F9LHplus2	GSM4816533	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained
+F9LHplus7	GSM4816534	GPL24676	Uterine fluid derived Extracellular Vesicles	True	retained

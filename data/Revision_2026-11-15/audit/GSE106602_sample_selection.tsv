@@ -1,0 +1,71 @@
+title	geo_accession	platform_id	receptivity time-point:ch1	tissue:ch1	retained	exclusion_reason
+IVF_NOTNV27LH8E	GSM2593200	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV29LH8E	GSM2593201	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV30LH8E	GSM2593202	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV32LH8E	GSM2593203	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV33LH8E	GSM2593204	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV35LH8E	GSM2593205	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV36LH8E	GSM2593206	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV38LH8E	GSM2593207	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV39LH8E	GSM2593208	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV41LH8E	GSM2593209	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV43LH8E	GSM2593210	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV44LH8E	GSM2593211	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV52LH8E	GSM2593212	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV58LH8E	GSM2593213	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV59LH8E	GSM2593214	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV62LH8E	GSM2593215	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV64LH8E	GSM2593216	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV71LH8E	GSM2593217	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV73LH8E	GSM2593218	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+IVF_NOTNV78LH8E	GSM2593219	GPL16791	LH+8	Endometrium	False	non-LH+7 time point
+Healthy_8LH2E	GSM2593220	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_8LH7E	GSM2593221	GPL16791	LH+7	Endometrium	True	retained
+Healthy_11LH2E	GSM2593222	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_11LH7E	GSM2593223	GPL16791	LH+7	Endometrium	True	retained
+Healthy_12LH2E	GSM2593224	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_12LH7E	GSM2593225	GPL16791	LH+7	Endometrium	True	retained
+Healthy_14LH2E	GSM2593226	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_14LH7E	GSM2593227	GPL16791	LH+7	Endometrium	True	retained
+Healthy_15LH2E	GSM2593228	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_15LH7E	GSM2593229	GPL16791	LH+7	Endometrium	True	retained
+Healthy_16LH2E	GSM2593230	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_16LH7E	GSM2593231	GPL16791	LH+7	Endometrium	True	retained
+Healthy_18LH2E	GSM2593232	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_18LH7E	GSM2593233	GPL16791	LH+7	Endometrium	True	retained
+Healthy_21LH2E	GSM2593234	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_21LH7E	GSM2593235	GPL16791	LH+7	Endometrium	True	retained
+Healthy_22LH2E	GSM2593236	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_22LH7E	GSM2593237	GPL16791	LH+7	Endometrium	True	retained
+Healthy_23LH2E	GSM2593238	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_23LH7E	GSM2593239	GPL16791	LH+7	Endometrium	True	retained
+Healthy_24LH2E	GSM2593240	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_24LH7E	GSM2593241	GPL16791	LH+7	Endometrium	True	retained
+Healthy_26LH2E	GSM2593244	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_26LH7E	GSM2593245	GPL16791	LH+7	Endometrium	True	retained
+Healthy_27LH2E	GSM2593246	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_27LH7E	GSM2593247	GPL16791	LH+7	Endometrium	True	retained
+Healthy_28LH2E	GSM2593248	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_28LH7E	GSM2593249	GPL16791	LH+7	Endometrium	True	retained
+Healthy_29LH2E	GSM2593250	GPL16791	LH+2	Endometrium	False	non-LH+7 time point
+Healthy_29LH7E	GSM2593251	GPL16791	LH+7	Endometrium	True	retained
+Healthy_30LH7E	GSM2593252	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri12LH7E	GSM2593253	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri13LH7E	GSM2593254	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri14LH7E	GSM2593255	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri17LH7E	GSM2593256	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri18LH7E	GSM2593257	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri19LH7E	GSM2593258	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri20LH7E	GSM2593259	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri21LH7E	GSM2593260	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri22LH7E	GSM2593261	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri23LH7E	GSM2593262	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri25LH7E	GSM2593263	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri26LH7E	GSM2593264	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri27LH7E	GSM2593265	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri28LH7E	GSM2593266	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri29LH7E	GSM2593267	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri30LH7E	GSM2593268	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri31LH7E	GSM2593269	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri32LH7E	GSM2593270	GPL16791	LH+7	Endometrium	True	retained
+IVF_fri33LH7E	GSM2593271	GPL16791	LH+7	Endometrium	True	retained

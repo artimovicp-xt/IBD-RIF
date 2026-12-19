@@ -1,0 +1,5 @@
+prior	library	symbols	mapped	input	tested	min_BH	retained
+primary	GO_BP	209	209	21	393	0.82870924615956	0
+primary	Reactome	209	209	21	19	0.882183209577146	0
+historical	GO_BP	206	206	21	390	0.87927279705403	0
+historical	Reactome	206	206	21	19	0.89698480089205	0

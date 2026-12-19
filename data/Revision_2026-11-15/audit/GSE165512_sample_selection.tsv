@@ -1,0 +1,171 @@
+title	geo_accession	platform_id	disease state:ch1	tissue:ch1	retained	exclusion_reason
+CM317	GSM5035032	GPL16791	Ulcerative colitis	colon	True	retained
+CMCD140	GSM5035033	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD147	GSM5035034	GPL16791	Chrohn's Disease	colon	False	no matching NCBI count column
+CMCD152	GSM5035035	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD154	GSM5035036	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD159	GSM5035037	GPL16791	Chrohn's Disease	colon	False	no matching NCBI count column
+CMCD161	GSM5035038	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD174	GSM5035039	GPL16791	Chrohn's Disease	colon	False	no matching NCBI count column
+CMCD196	GSM5035040	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD198	GSM5035041	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD203	GSM5035042	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD211	GSM5035043	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD227	GSM5035044	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD240	GSM5035045	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD259	GSM5035046	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD270	GSM5035047	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD275	GSM5035048	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD282	GSM5035049	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD286	GSM5035050	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD287	GSM5035051	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD294	GSM5035052	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD327	GSM5035053	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD335	GSM5035054	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD337	GSM5035055	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD357	GSM5035056	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD398	GSM5035057	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD403	GSM5035058	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD422	GSM5035059	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD426	GSM5035060	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD71	GSM5035061	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD72	GSM5035062	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD76	GSM5035063	GPL16791	Chrohn's Disease	colon	True	retained
+CMCD88	GSM5035064	GPL16791	Chrohn's Disease	colon	True	retained
+CMSA256	GSM5035065	GPL16791	Chrohn's Disease	colon	True	retained
+CMSA316	GSM5035066	GPL16791	Chrohn's Disease	colon	True	retained
+CMUC110	GSM5035067	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC192	GSM5035068	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC199	GSM5035069	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC200	GSM5035070	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC208	GSM5035071	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC231	GSM5035072	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC234	GSM5035073	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC285	GSM5035074	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC291	GSM5035075	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC295	GSM5035076	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC299	GSM5035077	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC301	GSM5035078	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC307	GSM5035079	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC313	GSM5035080	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC314	GSM5035081	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC323	GSM5035082	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC324	GSM5035083	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC331	GSM5035084	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC333	GSM5035085	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC334	GSM5035086	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC346	GSM5035087	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC352	GSM5035088	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC360	GSM5035089	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC363	GSM5035090	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC365	GSM5035091	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC366	GSM5035092	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC368	GSM5035093	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC377	GSM5035094	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC379	GSM5035095	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC380	GSM5035096	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC383	GSM5035097	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC394	GSM5035098	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC419	GSM5035099	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC427	GSM5035100	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC428	GSM5035101	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC431	GSM5035102	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC435	GSM5035103	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC439	GSM5035104	GPL16791	Ulcerative colitis	colon	True	retained
+CMUC89	GSM5035105	GPL16791	Ulcerative colitis	colon	True	retained
+CS219	GSM5035106	GPL16791	Healthy	colon	True	retained
+CS256	GSM5035107	GPL16791	Healthy	colon	True	retained
+CS257	GSM5035108	GPL16791	Healthy	colon	True	retained
+CS259	GSM5035109	GPL16791	Healthy	colon	True	retained
+CS261	GSM5035110	GPL16791	Healthy	colon	True	retained
+CS266	GSM5035111	GPL16791	Healthy	colon	False	no matching NCBI count column
+CS270	GSM5035112	GPL16791	Healthy	colon	True	retained
+CS277	GSM5035113	GPL16791	Healthy	colon	True	retained
+CS288	GSM5035114	GPL16791	Healthy	colon	True	retained
+CS290	GSM5035115	GPL16791	Healthy	colon	True	retained
+CS292	GSM5035116	GPL16791	Healthy	colon	True	retained
+CS293	GSM5035117	GPL16791	Healthy	colon	True	retained
+CS301	GSM5035118	GPL16791	Healthy	colon	True	retained
+CS306	GSM5035119	GPL16791	Healthy	colon	True	retained
+CS308	GSM5035120	GPL16791	Healthy	colon	True	retained
+CS315	GSM5035121	GPL16791	Healthy	colon	True	retained
+CS317	GSM5035122	GPL16791	Healthy	colon	False	no matching NCBI count column
+CS322	GSM5035123	GPL16791	Healthy	colon	True	retained
+CS327	GSM5035124	GPL16791	Healthy	colon	True	retained
+CS328	GSM5035125	GPL16791	Healthy	colon	True	retained
+CS330	GSM5035126	GPL16791	Healthy	colon	False	no matching NCBI count column
+CS331	GSM5035127	GPL16791	Healthy	colon	True	retained
+CS335	GSM5035128	GPL16791	Healthy	colon	True	retained
+CS338	GSM5035129	GPL16791	Healthy	colon	True	retained
+CS339	GSM5035130	GPL16791	Healthy	colon	True	retained
+CS343	GSM5035131	GPL16791	Healthy	colon	True	retained
+CS344	GSM5035132	GPL16791	Healthy	colon	True	retained
+CS350	GSM5035133	GPL16791	Healthy	colon	False	no matching NCBI count column
+CS351	GSM5035134	GPL16791	Healthy	colon	True	retained
+CS361	GSM5035135	GPL16791	Healthy	colon	True	retained
+CS388	GSM5035136	GPL16791	Healthy	colon	True	retained
+CS396	GSM5035137	GPL16791	Healthy	colon	True	retained
+CS405	GSM5035138	GPL16791	Healthy	colon	True	retained
+CS415	GSM5035139	GPL16791	Healthy	colon	True	retained
+CS424	GSM5035140	GPL16791	Healthy	colon	True	retained
+IM293	GSM5035141	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM296	GSM5035142	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM297	GSM5035143	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM300	GSM5035144	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM305	GSM5035145	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM309	GSM5035146	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM310	GSM5035147	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM311	GSM5035148	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM316	GSM5035149	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM320	GSM5035150	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM330	GSM5035151	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM332	GSM5035152	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM340	GSM5035153	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM348	GSM5035154	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM354	GSM5035155	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM356	GSM5035156	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM364	GSM5035157	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM372	GSM5035158	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM374	GSM5035159	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM376	GSM5035160	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM381	GSM5035161	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM382	GSM5035162	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM385	GSM5035163	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM390	GSM5035164	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM397	GSM5035165	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM404	GSM5035166	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM409	GSM5035167	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM412	GSM5035168	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM421	GSM5035169	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM425	GSM5035170	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM432	GSM5035171	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM438	GSM5035172	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM442	GSM5035173	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM445	GSM5035174	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM448	GSM5035175	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM449	GSM5035176	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IM451	GSM5035177	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IMSA256	GSM5035178	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IMSA276	GSM5035179	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IMSA286	GSM5035180	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IMSA343	GSM5035181	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+IS_238	GSM5035182	GPL16791	Healthy	ileum	False	non-colon tissue
+IS238	GSM5035183	GPL16791	Healthy	ileum	False	non-colon tissue
+IS243	GSM5035184	GPL16791	Healthy	ileum	False	non-colon tissue
+IS253	GSM5035185	GPL16791	Healthy	ileum	False	non-colon tissue
+IS283	GSM5035186	GPL16791	Healthy	ileum	False	non-colon tissue
+IS322	GSM5035187	GPL16791	Healthy	ileum	False	non-colon tissue
+IS399	GSM5035188	GPL16791	Healthy	ileum	False	non-colon tissue
+IS418	GSM5035189	GPL16791	Healthy	ileum	False	non-colon tissue
+IS430	GSM5035190	GPL16791	Healthy	ileum	False	non-colon tissue
+IS437	GSM5035191	GPL16791	Healthy	ileum	False	non-colon tissue
+IS444	GSM5035192	GPL16791	Healthy	ileum	False	non-colon tissue
+R276CMSA	GSM5035193	GPL16791	Chrohn's Disease	colon	True	retained
+R286CMSA	GSM5035194	GPL16791	Chrohn's Disease	colon	True	retained
+R292CMSA	GSM5035195	GPL16791	Chrohn's Disease	colon	True	retained
+R292IMSA	GSM5035196	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+R308CMSA	GSM5035197	GPL16791	Chrohn's Disease	colon	True	retained
+R316IMSA	GSM5035198	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+R347CMSA	GSM5035199	GPL16791	Chrohn's Disease	colon	True	retained
+R347IMSA	GSM5035200	GPL16791	Chrohn's Disease	ileum	False	non-colon tissue
+R371CMSA	GSM5035201	GPL16791	Chrohn's Disease	colon	True	retained
