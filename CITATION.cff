@@ -4,11 +4,14 @@ message: >-
   the study findings, please also cite the associated manuscript listed below.
 type: software
 version: "1.0.0"
+date-released: 2026-12-26
 repository-code: "https://github.com/artimovicp-xt/IBD-RIF"
 title: "IBD-associated transcription and endometrial receptivity: analysis workflow"
 authors:
   - family-names: "Artimovič"
     given-names: "Peter"
+    orcid: "https://orcid.org/0000-0003-4506-5425"
+    affiliation: "Department of Medical and Clinical Biochemistry, Faculty of Medicine, Pavol Jozef Šafárik University in Košice, Slovakia"
 license: GPL-3.0-only
 abstract: >-
   R and Python workflow for comparing colonic inflammatory bowel disease
