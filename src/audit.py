@@ -7,7 +7,7 @@ import hashlib,sys,importlib.metadata as im
 from scipy.stats import fisher_exact
 H=Path(__file__).parent
 
-m=pd.read_table(O/'ml.tsv');p=pd.read_table(O/'oof.tsv');ref=pd.read_table('Analysis/results/repeated_oof_predictions.tsv')
+m=pd.read_table(O/'ml.tsv');p=pd.read_table(O/'oof.tsv');ref=pd.read_table('cohort_inputs/repeated_oof_predictions.tsv')
 assert abs(p.p-ref['Logistic regression']).max()<1e-12
 print('OOF max delta',abs(p.p-ref['Logistic regression']).max());assert list(p['sample'])==list(ref.sample_id)
 assert all(len(set(g.split(',')))==21 and set(g.split(','))<=set(era) for g in m.genes)

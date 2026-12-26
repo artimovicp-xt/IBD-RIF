@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 suppressPackageStartupMessages({library(GSVA);library(BiocParallel);library(AnnotationDbi);library(org.Hs.eg.db)})
-root<-normalizePath('.',winslash='/');rev<-file.path(root,'Revision_2026-11-15');ref<-file.path(rev,'references')
+root<-normalizePath('.',winslash='/');rev<-file.path(root,'validation');ref<-file.path(rev,'references')
 source(file.path(ref,'xCell.R'));load(file.path(ref,'xCell.data.rda'));BiocParallel::register(BiocParallel::SerialParam())
 out<-file.path(root,'out/xCell');dir.create(out,showWarnings=FALSE)
 candidate<-read.delim('IBD_intersect_ERA_panel.tsv')$Symbol
@@ -16,7 +16,7 @@ for(tissue in c('endometrium','colon')) {
   if(tissue=='endometrium') {
     wanted<-rownames(read.csv(file.path(root,'metadata_LH7.csv'),row.names=1))
   }else {
-    m<-read.delim(file.path(root,'Analysis/results/GSE165512_heatmap/GSE165512_target5_metadata.tsv'));wanted<-m$sample_id
+    m<-read.delim(file.path(root,'cohort_inputs/GSE165512_colon/GSE165512_target5_metadata.tsv'));wanted<-m$sample_id
   }
   stopifnot(!anyDuplicated(wanted),all(wanted%in%names(tab)))
   xp<-as.matrix(tab[,wanted,drop=FALSE]);storage.mode(xp)<-'double'

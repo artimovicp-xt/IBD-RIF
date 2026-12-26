@@ -4,7 +4,7 @@
 
 from pathlib import Path
 import pandas as pd,numpy as np
-O=Path('out');V=Path('Revision_2026-11-15')
+O=Path('out');V=Path('validation')
 rows=[]
 def check(f,g,key='feature_id',cols='log2FoldChange padj'):
  try:
@@ -29,7 +29,7 @@ def check(f,g,key='feature_id',cols='log2FoldChange padj'):
 for g in (V/'pathway_xCell/DE').glob('*adjusted.tsv'):check(O/'DE'/g.name,g)
 for n in ['GSE111974','GSE103465']:check(O/(n+'.tsv'),V/f'external/{n}/limma_RIF_vs_fertile_all.tsv','Gene_symbol','logFC adj.P.Val')
 check(O/'P5.tsv',V/'external/GSE305811/DESeq2_RIF_vs_control_P5_all.tsv','Ensembl')
-for n in ['Fertile_LH7_vs_Fertile_LH2','ART_LH7_vs_Fertile_LH7','ART_LH7_vs_Fertile_LH2']:check(O/(n+'.tsv'),Path(f'Analysis/results/GSE158958_IBERA/DESeq2_{n}_all.tsv'),'Symbol')
+for n in ['Fertile_LH7_vs_Fertile_LH2','ART_LH7_vs_Fertile_LH7','ART_LH7_vs_Fertile_LH2']:check(O/(n+'.tsv'),Path(f'cohort_inputs/GSE158958_vesicles/DESeq2_{n}_all.tsv'),'Symbol')
 for n in ['colon','endometrium']:check(O/f'xCell/{n}_covariates.tsv',V/f'xCell_TPM/{n}_covariates.tsv','sample_id','PC1 PC2')
 check(O/'pathways/all_ORA_results.tsv',V/'pathway_xCell/all_ORA_results.tsv','analysis model universe_policy database ID','pvalue p.adjust')
 

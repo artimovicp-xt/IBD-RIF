@@ -2,7 +2,7 @@
 # Original author: Peter Artimovič
 # SPDX-License-Identifier: GPL-3.0-only
 
-root=normalizePath('.',winslash='/');rev=file.path(root,'Revision_2026-11-15');o=file.path(root,'out')
+root=normalizePath('.',winslash='/');rev=file.path(root,'validation');o=file.path(root,'out')
 library(Biobase);library(limma)
 for (id in c('GSE111974','GSE103465')) {
   dest <- file.path(rev,'external',id)
@@ -145,7 +145,7 @@ run_contrast <- function(counts, meta, numerator, denominator, subject_id = NULL
   attr(out, "n_denominator") <- sum(m$group == denominator)
   out
 }
-p='Analysis/results/GSE158958_IBERA'
+p='cohort_inputs/GSE158958_vesicles'
 x=map_and_collapse_symbols(read_raw_counts(NULL,p))
 m=read.delim(file.path(p,'selected_samples.tsv'),check.names=F);rownames(m)=m$geo_accession
 x=x[,m$title];colnames(x)=rownames(m);m$group=factor(m$group,levels=c('Fertile_LH2','Fertile_LH7','ART_LH7'))

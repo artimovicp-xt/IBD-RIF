@@ -1,6 +1,30 @@
-# IBD-associated transcription and endometrial receptivity
+# IBD–RIF | Cross-tissue transcriptomics
 
-Reproduce the numerical analyses for revision 2 from six frozen GEO datasets. The study compares independent colonic and endometrial cohorts. The external cohorts test expression associations, not classifier performance. The uterine-fluid comparison is ART versus fertile controls, not a RIF case–control study.
+**Can colonic gene expression in inflammatory bowel disease help prioritise receptivity genes altered in recurrent implantation failure?** This R and Python workflow evaluates that question across six independent GEO studies.
+
+[Run the workflow](#run) · [Analysis map](#what-is-recomputed) · [Numerical verification](VERIFICATION.md) · [Cite the software](CITATION.cff) · [Release history](CHANGELOG.md)
+
+The workflow accompanies *Cross-tissue convergence of inflammatory bowel disease signatures and endometrial receptivity genes in recurrent implantation failure*. The [manuscript snapshot](https://github.com/artimovicp-xt/IBD-RIF/tree/804ee6983a03d65c3ca88354787f73fbbe36bdff) remains accessible.
+
+| Study | Material and retained samples | Question |
+|---|---|---|
+| [GSE165512](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165512) | Colon: 40 ulcerative colitis, 37 Crohn’s disease, 31 controls | Which changes are shared across disease subtypes? |
+| [GSE106602](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106602) | LH+7 endometrium: 19 RIF, 16 fertile | How often are the selected genes altered relative to random receptivity panels? |
+| [GSE158958](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158958) | Uterine-fluid vesicles: 11 fertile pairs and 42 ART samples | Which transcripts vary with cycle timing and ART status? |
+| [GSE111974](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111974) · [GSE103465](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103465) · [GSE305811](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305811) | Independent endometrial cohorts: 48, 6 and 28 samples | Which associations replicate across settings? |
+
+The 21 candidates are defined before RIF testing. The intestinal and reproductive samples are not paired across patients. The external cohorts test expression associations, not classifier performance. ART status is not a RIF diagnosis.
+
+### Find the analysis behind a supplementary dataset
+
+| Datasets | Main scripts in [src](src) |
+|---|---|
+| S1–S3, S10 · Selection, enrichment and subtype sensitivity | de.R, panel.py, bench.py, fisher.R, final_prior.py |
+| S4 · Internal classification | ml.py, models.py, validate_models.py |
+| S5, S8, S9 · Pathways and composition sensitivity | candidate.R, xcell.R, de.R, pathways.R |
+| S6, S7 · Sample selection and external replication | external.R, verify.py, contrasts.py, audit.py |
+
+The [input inventory](inputs.tsv) distinguishes archived inputs from external downloads. Under `data/`, `cohort_inputs/` holds sample annotations and comparison files, `validation/` contains cohort and sensitivity references, and `pathway_reference/` defines the pathway comparisons. The seven `baseline_workbooks/` are historical checks, **not** the final ten supplementary datasets.
 
 ## License and citation
 
@@ -10,12 +34,13 @@ Please cite the software using [CITATION.cff](CITATION.cff). The associated manu
 
 ## Run
 
-Clone the repository with Git. No submission ZIP files, Git LFS or credentials are required. The first run downloads public GEO files and pinned xCell resources. See [sources and terms](THIRD_PARTY.md) before use. Use 64-bit Python 3.12 (tested with 3.12.14) and R 4.4.2 with Bioconductor 3.20. Run the following in the checkout root. Activate the virtual environment before installing Python packages.
+Clone the repository or extract the source archive into a new directory. No Git LFS or credentials are required. The first run downloads public GEO files and pinned xCell resources. See [sources and terms](THIRD_PARTY.md) before use. Use 64-bit Python 3.12 (tested with 3.12.14) and R 4.4.2 with Bioconductor 3.20. Run the following in the project root. Activate the virtual environment before installing Python packages.
 
 ```sh
 python -m venv .venv
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1
 # Linux/macOS: source .venv/bin/activate
+# Optional integrity check for Git clones only (skip for extracted archives)
 python -I check_tree.py
 python -I fetch.py
 python -m pip install -r requirements.txt

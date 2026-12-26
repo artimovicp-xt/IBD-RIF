@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 suppressPackageStartupMessages({library(AnnotationDbi);library(org.Hs.eg.db);library(clusterProfiler);library(ReactomePA)})
-root<-normalizePath('.',winslash='/');rev<-file.path(root,'Revision_2026-11-15');out<-file.path(root,'out/pathways')
+root<-normalizePath('.',winslash='/');rev<-file.path(root,'validation');out<-file.path(root,'out/pathways')
 dir.create(file.path(out,'DE'),recursive=TRUE,showWarnings=FALSE)
 dir.create(file.path(out,'ORA'),showWarnings=FALSE);dir.create(file.path(out,'gene_sets'),showWarnings=FALSE)
 wr<-function(x,p)write.table(x,file.path(out,p),sep='\t',quote=FALSE,row.names=FALSE,na='NA')
@@ -75,9 +75,9 @@ allora<-do.call(rbind,ora);wr(allora,'all_ORA_results.tsv')
 spec<-data.frame(panel=c('A','B','C','D'),analysis=c('common_IBD','RIF_vs_fertile','common_IBD','RIF_vs_fertile'),database=c('Reactome','Reactome','GO_BP','GO_BP'),file=c('common_IBD_Reactome.tsv','RIF_strict_DE_Reactome.tsv','common_IBD_GO_BP_simplified.tsv','RIF_strict_DE_GO_BP_simplified.tsv'))
 original<-list();fig<-list()
 for(i in seq_len(nrow(spec))) {
-  z<-rd(file.path(root,'results/enrichment/tables',spec$file[i]));z<-z[!is.na(z$p.adjust)&z$p.adjust<.05,,drop=FALSE];z<-z[order(z$p.adjust,z$pvalue),,drop=FALSE]
+  z<-rd(file.path(root,'pathway_reference',spec$file[i]));z<-z[!is.na(z$p.adjust)&z$p.adjust<.05,,drop=FALSE];z<-z[order(z$p.adjust,z$pvalue),,drop=FALSE]
   fullfile<-sub('_GO_BP_simplified','_GO_BP_full',spec$file[i],fixed=TRUE)
-  full<-rd(file.path(root,'results/enrichment/tables',fullfile));full<-full[!is.na(full$p.adjust)&full$p.adjust<.05,,drop=FALSE]
+  full<-rd(file.path(root,'pathway_reference',fullfile));full<-full[!is.na(full$p.adjust)&full$p.adjust<.05,,drop=FALSE]
   full$analysis<-spec$analysis[i];full$database<-spec$database[i];original[[i]]<-full
   top<-head(z,6);top$panel<-spec$panel[i];top$analysis<-spec$analysis[i];top$database<-spec$database[i];fig[[i]]<-top
 }

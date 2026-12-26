@@ -86,7 +86,7 @@ def make_search(estimator, search_type, params, inner_cv, fold_seed):
     )
 
 x=X[genes]
-ref=pd.read_table('Analysis/results/repeated_oof_predictions.tsv').set_index('sample_id').loc[x.index]
+ref=pd.read_table('cohort_inputs/repeated_oof_predictions.tsv').set_index('sample_id').loc[x.index]
 rows=[];summ=[];pred=ref[['outcome']].copy()
 for name,(model,typ,params) in model_specs().items():
  if name=='Logistic regression':continue

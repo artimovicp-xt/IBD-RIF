@@ -4,7 +4,7 @@
 
 from pathlib import Path
 import numpy as np,pandas as pd
-O=Path('out');V=Path('Revision_2026-11-15')
+O=Path('out');V=Path('validation')
 
 
 prior=pd.read_csv('ERA_genepanel_DiazGimeno2011_Table1.csv',header=None)[0].unique()

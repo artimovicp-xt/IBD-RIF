@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 suppressPackageStartupMessages(library(DESeq2))
-root <- normalizePath('.',winslash='/'); rev <- file.path(root,'Revision_2026-11-15')
+root <- normalizePath('.',winslash='/'); rev <- file.path(root,'validation')
 out <- file.path(root,'out'); dir.create(file.path(out,'DE'),recursive=TRUE,showWarnings=FALSE)
 diagnostics <- list()
 fit <- function(cts,meta,num,den,label,cov) {
@@ -27,7 +27,7 @@ fit <- function(cts,meta,num,den,label,cov) {
     write.table(r,dest,sep='\t',quote=FALSE,row.names=FALSE,na='NA')
   }
 }
-p<-file.path(root,'Analysis/results/GSE165512_heatmap')
+p<-file.path(root,'cohort_inputs/GSE165512_colon')
 d<-read.delim(gzfile(file.path(p,'GSE165512_raw_counts_GRCh38.p13_NCBI.tsv.gz')),check.names=FALSE)
 m<-read.delim(file.path(p,'GSE165512_metadata.tsv'),check.names=FALSE)
 m<-m[tolower(m[['tissue:ch1']])=='colon' & m$geo_accession%in%names(d),,drop=FALSE];rownames(m)<-m$geo_accession

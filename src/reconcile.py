@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 from bench import *
-def book(i):return pd.read_excel(f'Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S{i}.xlsx')
+def book(i):return pd.read_excel(f'baseline_workbooks/Supplementary_Dataset_S{i}.xlsx')
 ann=pd.read_table(V/'summary/frozen_colon_annotation.tsv').set_index('GeneID').Symbol
 def de(n):
  a=pd.read_table(O/f'DE/{n}_unadjusted.tsv')

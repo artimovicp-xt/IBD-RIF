@@ -4,7 +4,7 @@
 
 from bench import *
 from scipy.stats.contingency import odds_ratio
-def book(n,i=0):return pd.read_excel(f'Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S{n}.xlsx',sheet_name=i)
+def book(n,i=0):return pd.read_excel(f'baseline_workbooks/Supplementary_Dataset_S{n}.xlsx',sheet_name=i)
 s=book(2).set_index('gene symbol');assert set(s.index)==set(genes)
 assert np.allclose(s.iloc[:,7],d.loc[s.index].log2FoldChange)
 strict=lambda l,p:(p<.05)&(abs(l)>1)
@@ -66,7 +66,7 @@ for n,path in [('165512','audit/GSE165512_sample_selection'),('106602','audit/GS
  if 'retained' not in b:
   b=b.merge(pd.read_table(V/f'external/GSE{n}/metadata_1.tsv')[['geo_accession','platform_id']],on='geo_accession',validate='1:1');b['retained']=True
  if n=='158958':
-  b=b.merge(pd.read_table('Analysis/results/GSE158958_IBERA/selected_samples.tsv')[['geo_accession','group']],how='left')
+  b=b.merge(pd.read_table('cohort_inputs/GSE158958_vesicles/selected_samples.tsv')[['geo_accession','group']],how='left')
  if n=='106602':b['group']=b.geo_accession.map(meta.condition)
  b['GEO']='GSE'+n
  manifest.append(b[[c for c in b if c in ['GEO','geo_accession','title','platform_id','retained','exclusion_reason','group','source_name_ch1'] or c.endswith(':ch1')]])

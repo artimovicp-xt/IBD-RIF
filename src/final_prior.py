@@ -5,7 +5,7 @@
 from bench import *
 from scipy.stats import fisher_exact
 from scipy.stats.contingency import odds_ratio
-def book(n,i=0):return pd.read_excel(f'Revision_IBD_poslane/Supplementary/Supplementary_Dataset_S{n}.xlsx',sheet_name=i)
+def book(n,i=0):return pd.read_excel(f'baseline_workbooks/Supplementary_Dataset_S{n}.xlsx',sheet_name=i)
 ann=pd.read_table(V/'summary/frozen_colon_annotation.tsv').set_index('GeneID').Symbol
 def de(n):
  a=pd.read_table(O/f'DE/{n}_unadjusted.tsv')

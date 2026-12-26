@@ -3,6 +3,8 @@ message: >-
   Please cite this software when using the analysis workflow. If you discuss
   the study findings, please also cite the associated manuscript listed below.
 type: software
+version: "1.0.0"
+repository-code: "https://github.com/artimovicp-xt/IBD-RIF"
 title: "IBD-associated transcription and endometrial receptivity: analysis workflow"
 authors:
   - family-names: "Artimovič"

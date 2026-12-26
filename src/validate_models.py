@@ -27,7 +27,7 @@ def stratified_bootstrap_metrics(y, preds, n_boot=5000):
 p=pd.read_table(O/'model_predictions.tsv',index_col=0).loc[X.index]
 p['Logistic regression']=pd.read_table(O/'oof.tsv').set_index('sample').loc[X.index].p
 q=pd.read_table(O/'performance.tsv').set_index('model')
-ref=pd.read_table('Analysis/results/repeated_oof_predictions.tsv').set_index('sample_id').loc[X.index]
+ref=pd.read_table('cohort_inputs/repeated_oof_predictions.tsv').set_index('sample_id').loc[X.index]
 assert np.array_equal(p.outcome,y)
 b=stratified_bootstrap_metrics(y,{n:p[n] for n in q.index})
 rows=[]
