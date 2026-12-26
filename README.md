@@ -1,5 +1,7 @@
 # IBD–RIF: Cross-tissue transcriptomic analysis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668284.svg)](https://doi.org/10.5281/zenodo.25668284)
+
 This R and Python workflow tests whether genes dysregulated in both Crohn’s disease and ulcerative colitis are overrepresented among endometrial receptivity genes altered in recurrent implantation failure (RIF).
 
 [Run the workflow](#run) · [Analysis map](#analysis-map) · [Supplementary datasets](#supplementary-datasets) · [Verification](VERIFICATION.md) · [Citation](CITATION.cff)
@@ -74,7 +76,9 @@ See the [input inventory](inputs.tsv) for file sources and checksums, and [numer
 
 ## Citation
 
-Please cite [Peter Artimovič’s software](CITATION.cff) when using the workflow. When discussing the findings, also cite the associated manuscript.
+Artimovič, P. (2026). *IBD-associated transcription and endometrial receptivity: analysis workflow* (Version 1.0.0) [Software]. Zenodo. [10.5281/zenodo.25668284](https://doi.org/10.5281/zenodo.25668284)
+
+See [CITATION.cff](CITATION.cff) for machine-readable metadata. When discussing the findings, please also cite the associated manuscript.
 
 ## License
 

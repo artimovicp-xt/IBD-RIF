@@ -4,6 +4,7 @@ message: >-
   the study findings, please also cite the associated manuscript listed below.
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25668284"
 date-released: 2026-12-26
 repository-code: "https://github.com/artimovicp-xt/IBD-RIF"
 title: "IBD-associated transcription and endometrial receptivity: analysis workflow"
