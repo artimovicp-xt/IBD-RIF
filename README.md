@@ -8,9 +8,7 @@ This R and Python workflow tests whether genes dysregulated in both Crohn’s di
 
 ## Associated manuscript
 
-*Cross-tissue convergence of inflammatory bowel disease signatures and endometrial receptivity genes in recurrent implantation failure.*
-
-The [code cited in the manuscript](https://github.com/artimovicp-xt/IBD-RIF/tree/804ee6983a03d65c3ca88354787f73fbbe36bdff) is preserved at `804ee69`. See the [release history](CHANGELOG.md) for subsequent changes.
+*Cross-tissue transcriptomic analysis of inflammatory bowel disease-associated signatures and endometrial receptivity genes in recurrent implantation failure.*
 
 ## Study cohorts
 
